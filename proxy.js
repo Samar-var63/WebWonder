@@ -8,7 +8,7 @@ const ROLE_RESTRICTED_ROUTES = {
   "/teams/manage": ["Captain", "Organizer"],
 };
 
-export function middleware(request) {
+export function proxy(request) {
   const { pathname } = request.nextUrl;
   const token = request.cookies.get("token")?.value;
 
